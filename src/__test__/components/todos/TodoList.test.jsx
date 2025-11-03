@@ -1,7 +1,8 @@
 import { render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
-import { TodoContext } from "../../../.././context/TodoContext";
-import TodoList from "../../../todos/TodoList";
+import { TodoContext } from "../../../context/TodoContext";
+import TodoList from "../../../components/todos/TodoList";
+
 
 describe("TodoList Component", () => {
   it("renders todo items when todos exist", () => {

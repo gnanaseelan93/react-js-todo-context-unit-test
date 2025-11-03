@@ -1,8 +1,8 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { TodoContext } from "../../../.././context/TodoContext";
-import TodoItems from "../../../todos/TodoItems";
+import TodoItems from "../../../components/todos/TodoItems";
+import { TodoContext } from "../../../context/TodoContext";
 
 
 describe("TodoItems Component", () => {

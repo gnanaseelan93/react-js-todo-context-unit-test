@@ -1,7 +1,7 @@
 import { render, screen } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
-import { TodoContext } from "../../../.././context/TodoContext";
-import TodoForm from "../../../todos/TodoForm";
+import { TodoContext } from "../../../context/TodoContext";
+import TodoForm from "../../../components/todos/TodoForm";
 import userEvent from "@testing-library/user-event";
 
 describe("TodoForm Component (userEvent)", () => {

@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { reducer } from "../../.././context/TodoContext"; 
+import { reducer } from "../.././context/TodoContext"; 
 
 describe("Todo Reducer", () => {
   const initialState = { todos: [], loading: false, error: null };
